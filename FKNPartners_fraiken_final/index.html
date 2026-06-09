@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 
 <head>
@@ -41,7 +41,7 @@
         content="default-src 'self'; img-src 'self' data: https://www.fknpartners.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://www.googletagmanager.com; connect-src 'self' https://api.emailjs.com https://formsubmit.co https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests" />
     <!-- ============================================================
          GOOGLE ANALYTICS 4 — Consent Mode v2 (RGPD / AEPD compliant)
-         IMPORTANTE: Sustituye G-XXXXXXXXXX por tu ID de medición real.
+         IMPORTANTE: Sustituye G-P9FHY78L1T por tu ID de medición real.
          Encuéntralo en: analytics.google.com → Admin → Flujos de datos
          ============================================================ -->
     <script>
@@ -1612,6 +1612,8 @@
             margin-bottom: 0;
             font-size: 13px;
             line-height: 1.6;
+            flex: 1;
+            min-width: 0;
             color: var(--text-secondary);
             font-weight: 500;
         }
@@ -1851,6 +1853,7 @@
             border-radius: var(--radius-2xl);
             box-shadow: var(--shadow-xl);
             overflow-y: auto;
+            overflow-x: hidden;
             outline: none;
             transform: translateY(20px) scale(0.98);
             transition: transform var(--transition-slow);
